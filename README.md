@@ -1,5 +1,7 @@
 # Local Analytics Copilot
 
+![Yerel analiz asistanı masaüstü paneli](apps/desktop/public/previews/dashboard-dark.png)
+
 [![CI](https://github.com/Blacksidemre/local-analytics-copilot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Blacksidemre/local-analytics-copilot/actions/workflows/ci.yml)
 
 **Şirket verisini dışarı çıkarmadan çalışan, hesapları deterministik araçlarla yapan ve her sayısal
